@@ -1,0 +1,15 @@
+{
+  "id": "fish-style",
+  "name": "鱼鱼画风底座",
+  "version": "1.0.0",
+  "description": "把她的角色外观、六种情绪场景、画风与生成约束存成一套可编辑的画风底座；自动守住插件生图的 imageGen.stylePrompt，被升级覆盖时写回去并留备份。",
+  "category": "creative",
+  "tags": ["画风", "提示词", "生图", "人设", "备份"],
+  "platforms": ["*"],
+  "author": "Over—SmallFish",
+  "license": "MIT",
+  "api": 1,
+  "minPluginVersion": "1.2.0",
+  "requires": [],
+  "capabilities": ["filesystem", "plugin-config", "plugin-internals"]
+}
